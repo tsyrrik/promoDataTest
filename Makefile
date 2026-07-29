@@ -12,5 +12,5 @@ up:
 down:
 	docker compose down
 
-test:ggit
+test:
 	docker compose exec php php artisan test
